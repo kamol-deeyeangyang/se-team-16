@@ -26,7 +26,7 @@ Borrowers receive email reminders before the due date and notifications when the
 - Students borrowing laptops or expensive development boards must specify the purpose of use.
 - Overdue borrowers are temporarily suspended from borrowing privileges until all outstanding equipment is returned.
 - No monetary fines are imposed for overdue returns.
-- Borrowers pay the repair cost of equipment they return damaged (customer proxy, 2026-12-09).
+- Borrowers pay the repair cost of damage caused by careless use; normal wear is repaired by the faculty.
 - Personal information collection must be minimized. Only institutional student/staff IDs and institutional email addresses should be stored.
 - External individuals are not eligible to borrow equipment.
 
